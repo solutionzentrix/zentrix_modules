@@ -1,16 +1,24 @@
 {
     'name': 'Invoice Customer Reference',
     'version': '17.0.1.0.0',
-    'author': 'Creative Solutions',
-    'depends': ['base','account'],
     'category': 'Accounting',
-    'summary': 'Append customer reference to invoice',
+    'summary': 'Append customer reference to invoices',
+    'description': """
+Invoice Customer Reference
+
+This module appends customer references to customer invoices.
+""",
+    'author': 'Zentrix',
+    'website': 'https://zentrixsolutions.odoo.com',
     'license': 'LGPL-3',
+    'depends': [
+        'base',
+        'account',
+    ],
     'data': [
         'views/inherit_account_move_view.xml',
     ],
     'installable': True,
     'application': False,
-    'price': 0,
-    'currency': 'USD',
+    'auto_install': False,
 }
