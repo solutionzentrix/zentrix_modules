@@ -18,6 +18,7 @@ This module appends customer references to customer invoices.
     'data': [
         'views/inherit_account_move_view.xml',
     ],
+    'images': ['static/description/banner.gif', ],
     'installable': True,
     'application': False,
     'auto_install': False,
